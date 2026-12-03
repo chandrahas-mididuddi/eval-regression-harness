@@ -1,0 +1,9 @@
+# Gate rules for pull requests. A run fails the gate if ANY of these hold.
+min_pass_rate: 0.8
+min_category_rate:
+  summarisation: 0.5
+  extraction: 0.8
+  classification: 0.8
+  refusal: 0.8
+max_regressions: 0
+max_pass_rate_drop: 0.05
